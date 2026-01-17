@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chania Cool Coaches | Bus Booking</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: #0a4d8c;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        section {
+            max-width: 600px;
+            background: white;
+            margin: 30px auto;
+            padding: 20px;
+            border-radius: 6px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #0a4d8c;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        select, input, button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+        }
+
+        button {
+            background: #0a4d8c;
+            color: white;
+            border: none;
+            margin-top: 15px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #083a68;
+        }
+
+        .routes, .contact {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        footer {
+            background: #0a4d8c;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Chania Cool Coaches</h1>
+    <p>Comfort • Safety • Reliability</p>
+</header>
+
+<section>
+    <h2>Book Your Bus Ticket</h2>
+
+    <form onsubmit="bookBus(event)">
+        <label>From</label>
+        <select required>
+            <option value="">Select Departure</option>
+            <option>Nairobi</option>
+            <option>Mombasa</option>
+            <option>Ukunda</option>
+        </select>
+
+        <label>To</label>
+        <select required>
+            <option value="">Select Destination</option>
+            <option>Nairobi</option>
+            <option>Mombasa</option>
+            <option>Ukunda</option>
+        </select>
+
+        <label>Travel Date</label>
+        <input type="date" required>
+
+        <label>Number of Passengers</label>
+        <input type="number" min="1" max="60" required>
+
+        <button type="submit">Book Now</button>
+    </form>
+
+    <div class="routes">
+        <h3>Available Routes</h3>
+        <p>Nairobi ⇄ Mombasa</p>
+        <p>Nairobi ⇄ Ukunda</p>
+        <p>Mombasa ⇄ Ukunda</p>
+    </div>
+
+    <div class="contact">
+        <h3>Customer Care</h3>
+        <p>📞 0798038880</p>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Chania Cool Coaches Transport Services</p>
+</footer>
+
+<script>
+    function bookBus(event) {
+        event.preventDefault();
+        alert("Booking received! Our customer care will contact you shortly.");
+    }
+</script>
+
+</body>
+</html><html></html>
